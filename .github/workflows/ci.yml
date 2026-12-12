@@ -54,6 +54,8 @@ jobs:
         with:
           context: app
           push: true
+          provenance: false
+          sbom: false
           build-args: APP_VERSION=${{ github.sha }}
           tags: |
             ghcr.io/kkkalyadin/pipeline-lab:${{ github.sha }}
